@@ -1,0 +1,15 @@
+{
+  "answers": {
+    "problem1.txt": 21,
+    "problem2.txt": 15,
+    "problem3.txt": 42,
+    "problem4.txt": 11,
+    "problem5.txt": 9,
+    "problem6.txt": 50,
+    "problem7.txt": 28,
+    "problem8.txt": 6,
+    "problem9.txt": 27,
+    "problem10.txt": 32
+  },
+  "sum_of_answers": 241
+}
